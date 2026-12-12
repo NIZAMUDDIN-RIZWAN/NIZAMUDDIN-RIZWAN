@@ -42,23 +42,9 @@
 
 </div>
 
-```js
-const developer = {
-  name: "Nizamuddin Rizwan",
-  role: "Full Stack Web Developer",
-  also: ["Python Developer", "Aspiring Data Scientist"],
-  creative: ["Photographer", "Videographer"],
-  building: "Political Organization Management Platform",
-  improving: "MyShop E-commerce Platform",
-  learning: ["Python", "SQL", "Data Analytics", "Automation"],
-  openTo: "Collaboration on Python, data & web projects",
-  motto: "Logic meets creativity.",
-
-  sayHi() {
-    return "Let's build something great together! 🚀";
-  },
-};
-```
+<div align="center">
+  <img src="./about-me.svg" width="100%" alt="About me: Nizamuddin Rizwan, Full Stack Web Developer" />
+</div>
 
 <div align="center">
 
