@@ -37,11 +37,10 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=22D3EE&background=0D1117&center=true&vCenter=true&width=780&height=60&lines=%24+whoami+%E2%86%92+Nizamuddin+Rizwan;%24+role+%E2%86%92+Full+Stack+Web+Developer;%24+stack+%E2%86%92+Python+%7C+JavaScript+%7C+React+%7C+Next.js+%7C+Node.js;%24+building+%E2%86%92+Political+Organization+Platform;%24+improving+%E2%86%92+MyShop+E-commerce;%24+learning+%E2%86%92+SQL+%7C+Data+Analytics+%7C+Automation;%24+status+%E2%86%92+online+and+open+to+collaborate" alt="Terminal typing animation" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:0E7490,100:8B5CF6&text=nizamuddin%40rizwan%3A%20~%2Fabout-me%20%E2%80%94%20developer.js&fontSize=15&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Terminal window" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=900&color=22D3EE&background=0D1117&center=true&vCenter=true&width=900&height=56&lines=%24+whoami+%E2%86%92+Nizamuddin+Rizwan;%24+role+%E2%86%92+Full+Stack+Web+Developer;%24+stack+%E2%86%92+Python+%7C+JavaScript+%7C+React+%7C+Next.js+%7C+Node.js;%24+building+%E2%86%92+Political+Organization+Platform;%24+improving+%E2%86%92+MyShop+E-commerce;%24+learning+%E2%86%92+SQL+%7C+Data+Analytics+%7C+Automation;%24+status+%E2%86%92+online+and+open+to+collaborate" width="100%" alt="Terminal typing animation" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:0E7490,100:8B5CF6&text=nizamuddin%40rizwan%3A%20~%2Fabout-me%20%E2%80%94%20developer.js&fontSize=15&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Terminal window" />
 
 ```js
 const developer = {
@@ -62,6 +61,10 @@ const developer = {
 ```
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=700&color=4ADE80&background=0D1117&center=true&vCenter=true&width=900&height=50&lines=%24+npm+run+dev;%3E+ready+on+http%3A%2F%2Flocalhost%3A3000;%24+python+manage.py+runserver;%24+git+commit+-m+%22ship+it%22;%24+git+push+origin+main" width="100%" alt="Coding commands animation" />
+
+<br/>
 
 <table>
 <tr>
