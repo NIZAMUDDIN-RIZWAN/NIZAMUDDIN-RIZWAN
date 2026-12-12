@@ -1,66 +1,192 @@
-<h1 align="center">Hi 👋, I'm Nizamuddin Rizwan</h1>
-<h3 align="center">Aspiring Data Scientist | Full-Stack Development | Python Developer | Photographer | Videographer | Digital Mentor | Creative Thinker | Exploring Data Analytics</h3>
+from pathlib import Path
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nizamuddin-rizwan&label=Profile%20views&color=0e75b6&style=flat" alt="nizamuddin-rizwan" /> </p>
+readme = r'''<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nizamuddin-rizwan" alt="nizamuddin-rizwan" /></a> </p>
+<!-- Replace the banner text or colors if you want a different look -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:164E63,100:0E7490&text=NIZAMUDDIN%20RIZWAN&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Code%20%7C%20Create%20%7C%20Capture%20%7C%20Learn&descAlignY=58&descSize=16" width="100%" alt="Nizamuddin Rizwan profile banner" />
 
-<p align="left"> <a href="https://twitter.com/nizamuddin_56" target="blank"><img src="https://img.shields.io/twitter/follow/nizamuddin_56?logo=twitter&style=for-the-badge" alt="nizamuddin_56" /></a> </p>
+<h2>Hey there! 👋 I'm Nizamuddin Rizwan</h2>
 
-- 🔭 I’m currently working on **A political management website featuring document management, member registration, organized member databases and administrative tools to manage organizational information.**
-
-- 🌱 I’m currently learning **Python, Data Analytics, SQL, Automation, Full-Stack Development and modern web technologies.**
-
-- 👯 I’m looking to collaborate on **Python projects, data analytics, web development and creative tech projects.**
-
-- 🤝 I’m looking for help with **Improving my skills in data science, full-stack development and building better web projects.**
-
-- 👨‍💻 All of my projects are available at [https://github.com/NIZAMUDDIN-RIZWAN](https://github.com/NIZAMUDDIN-RIZWAN)
-
-- 📝 I regularly write articles on [I enjoy writing about technology, programming, photography and creative ideas. (Blog coming soon!)](I enjoy writing about technology, programming, photography and creative ideas. (Blog coming soon!))
-
-- 💬 Ask me about **Python, Excel, Data Analysis, Web Development, Photography, Videography and E-commerce.**
-
-- 📫 How to reach me **rizwannizamuddin1@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1JP6srwV-GJJlyGgbPt9g6WtVivyaoJnh/view?usp=drive_link](https://drive.google.com/file/d/1JP6srwV-GJJlyGgbPt9g6WtVivyaoJnh/view?usp=drive_link)
-
-- ⚡ Fun fact **I love turning ideas into real projects. Sometimes I'm writing code, sometimes behind a camera, and sometimes helping others learn something new!**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/@nizamuddin-rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="@nizamuddin-rizwan" height="30" width="40" /></a>
-<a href="https://dev.to/nizamuddin_rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="nizamuddin_rizwan" height="30" width="40" /></a>
-<a href="https://twitter.com/nizamuddin_56" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nizamuddin_56" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nizamuddin-rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nizamuddin-rizwan" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/nizamuddin-rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="nizamuddin-rizwan" height="30" width="40" /></a>
-<a href="https://codesandbox.com/nizamuddin-rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="nizamuddin-rizwan" height="30" width="40" /></a>
-<a href="https://kaggle.com/nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://fb.com/nizamuddin.rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nizamuddin.rizwan" height="30" width="40" /></a>
-<a href="https://instagram.com/nizamuddin_rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nizamuddin_rizwan" height="30" width="40" /></a>
-<a href="https://dribbble.com/nizamuddin-rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="nizamuddin-rizwan" height="30" width="40" /></a>
-<a href="https://www.behance.net/nizamudrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="nizamudrizwan" height="30" width="40" /></a>
-<a href="https://hashnode.com/@nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://medium.com/@nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/nizamuddinriz1" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="nizamuddinriz1" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/rizwannizamuddin1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="rizwannizamuddin1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/nizamuddinrizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="nizamuddinrizwan" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/zJAgp8pzde" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/zJAgp8pzde" height="30" width="40" /></a>
-<a href="/nizamuddin rizwan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="nizamuddin rizwan" height="30" width="40" /></a>
+<p>
+  <strong>Aspiring Data Scientist</strong> · <strong>Python Developer</strong> ·
+  <strong>Photographer</strong> · <strong>Videographer</strong> ·
+  <strong>Digital Mentor</strong> · <strong>Creative Thinker</strong>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://github.com/nizamuddin-rizwan">
+    <img src="https://komarev.com/ghpvc/?username=nizamuddin-rizwan&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <a href="https://github.com/nizamuddin-rizwan?tab=followers">
+    <img src="https://img.shields.io/github/followers/nizamuddin-rizwan?style=for-the-badge&logo=github&label=FOLLOWERS&color=164e63" alt="GitHub followers" />
+  </a>
+  <a href="mailto:rizwannizamuddin1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20connect-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nizamuddin-rizwan&show_icons=true&locale=en&layout=compact" alt="nizamuddin-rizwan" /></p>
+<p>
+  <a href="https://github.com/nizamuddin-rizwan">GitHub</a> •
+  <a href="https://drive.google.com/file/d/1JP6srwV-GJJlyGgbPt9g6WtVivyaoJnh/view">Resume</a> •
+  <a href="https://sites.google.com/view/nizamuddinrizwan/home">Website</a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nizamuddin-rizwan&show_icons=true&locale=en" alt="nizamuddin-rizwan" /></p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nizamuddin-rizwan&" alt="nizamuddin-rizwan" /></p>
+---
+
+## `whoami` — A little about me
+
+I'm a student who enjoys bringing ideas to life through technology and creativity. I spend my time learning, building practical projects, exploring data, and capturing stories through photography and video.
+
+- 🔭 **Building:** A political organization management platform for organizing documents, member information, and administrative workflows.
+- 🛒 **Also working on:** MyShop, an e-commerce project focused on product management and a better shopping experience.
+- 🌱 **Learning:** Python, data analytics, SQL, automation, and full-stack development.
+- 🤝 **Open to:** Collaborating on Python, data, web development, and creative technology projects.
+- 💬 **Talk to me about:** Python, Excel, data analysis, web development, photography, videography, and e-commerce.
+- 📫 **Reach me:** [rizwannizamuddin1@gmail.com](mailto:rizwannizamuddin1@gmail.com)
+- 📄 **Resume:** [View my CV](https://drive.google.com/file/d/1JP6srwV-GJJlyGgbPt9g6WtVivyaoJnh/view)
+
+> I like the space where logic meets creativity — one day it's code, the next day it's a camera.
+
+---
+
+## 🚧 What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ Political Organization Management Platform</h3>
+      <p>A web platform in development, designed to help an organization manage information in one place.</p>
+      <ul>
+        <li>Document organization and management</li>
+        <li>Member registration and records</li>
+        <li>Structured member database</li>
+        <li>Administrative management tools</li>
+      </ul>
+      <sub><strong>Status:</strong> In development</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛍️ MyShop — E-commerce Platform</h3>
+      <p>An e-commerce project focused on product administration, customer experience, and practical online-store workflows.</p>
+      <ul>
+        <li>Product and store management</li>
+        <li>Customer-facing shopping experience</li>
+        <li>Admin features and improvements</li>
+      </ul>
+      <sub><strong>Status:</strong> Ongoing improvements</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/nizamuddin-rizwan?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-View%20projects-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
+</p>
+
+---
+
+## 🧰 Tools & technologies
+
+*These are the tools I use, study, or explore in my projects. I'm continuously improving my skills.*
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode,mysql,postgres,react,nextjs,nodejs&perline=6" alt="Technology icons" />
+</p>
+
+| Area | Tools and interests |
+|---|---|
+| Programming | Python, JavaScript |
+| Web development | HTML, CSS, JavaScript, React, Next.js |
+| Data & databases | Excel, SQL, Pandas, MySQL, PostgreSQL |
+| Workflow | Git, GitHub, VS Code, automation |
+| Creative work | Photography, videography, visual storytelling |
+
+---
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<a href="https://github.com/nizamuddin-rizwan">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nizamuddin-rizwan&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/nizamuddin-rizwan">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nizamuddin-rizwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Most used languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/nizamuddin-rizwan">
+  <img width="70%" src="https://streak-stats.demolab.com?user=nizamuddin-rizwan&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
+</a>
+
+<br/>
+
+<a href="https://github.com/nizamuddin-rizwan">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nizamuddin-rizwan&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&radius=12" alt="GitHub contribution activity graph" />
+</a>
+
+</div>
+
+<details>
+  <summary><strong>📌 How to read these stats</strong></summary>
+  <br/>
+  GitHub statistics are generated from public GitHub activity and repository data. Language cards estimate language usage from repositories; they do not measure skill level. Some third-party cards may take time to load or may be temporarily unavailable.
+</details>
+
+---
+
+## 🏅 Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nizamuddin-rizwan&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub profile trophies" />
+</div>
+
+---
+
+## 🌍 Find me around the web
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/nizamuddin-rizwan">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://x.com/NIZAMUDDIN_56">
+  <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+<a href="https://www.instagram.com/nizamuddin_rizwan/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.facebook.com/profile.php?id=61552270490602">
+  <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+<a href="https://www.youtube.com/@nizamuddinrizwan">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="https://www.behance.net/nizamudrizwan">
+  <img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+</a>
+<a href="mailto:rizwannizamuddin1@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for stopping by! ✨
+
+**Keep learning. Keep building. Keep creating.**
+
+<sub>Made with curiosity and a little bit of coffee ☕</sub>
+
+</div>
+'''
+
+path = Path("/mnt/data/README.md")
+path.write_text(readme, encoding="utf-8")
+print(f"Created {path} ({len(readme.splitlines())} lines, {path.stat().st_size} bytes)")
