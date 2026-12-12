@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,50:0E7490,100:22D3EE&text=NIZAMUDDIN%20RIZWAN&fontColor=FFFFFF&fontSize=52&fontAlignY=40&animation=twinkling&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Capture%20%E2%80%A2%20Learn&descAlignY=62&descSize=18" width="100%" alt="Nizamuddin Rizwan banner" />
 
 <a href="https://github.com/nizamuddin-rizwan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=50&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Python+%26+Full-Stack+Developer+%F0%9F%92%BB;Photographer+%26+Videographer+%F0%9F%93%B8;Digital+Mentor+%26+Creative+Thinker+%F0%9F%92%A1;Turning+ideas+into+real+projects+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=50&lines=Full+Stack+Web+Developer+%F0%9F%92%BB;Aspiring+Data+Scientist+%F0%9F%93%8A;Python+Developer+%F0%9F%90%8D;Photographer+%26+Videographer+%F0%9F%93%B8;Digital+Mentor+%26+Creative+Thinker+%F0%9F%92%A1;Turning+ideas+into+real+projects+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
 <br/>
@@ -32,18 +32,36 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-22d3ee?style=for-the-badge&labelColor=0f172a&logo=statuspage&logoColor=22d3ee" alt="Status online" />
-<img src="https://img.shields.io/badge/MODE-BUILDING-8b5cf6?style=for-the-badge&labelColor=0f172a" alt="Mode building" />
+<img src="https://img.shields.io/badge/ROLE-FULL_STACK_WEB_DEVELOPER-8b5cf6?style=for-the-badge&labelColor=0f172a&logo=visualstudiocode&logoColor=8b5cf6" alt="Role full stack web developer" />
 <img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-f472b6?style=for-the-badge&labelColor=0f172a" alt="Open to collaboration" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:0E7490,100:8B5CF6&text=nizamuddin%40rizwan%3A%20~%2Fabout-me&fontSize=15&fontColor=FFFFFF&animation=fadeIn" width="760" alt="terminal window" />
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2400&pause=700&color=22D3EE&background=0D1117&repeat=true&multiline=true&width=760&height=270&lines=%3E+boot+sequence+initiated...;%3E+user++++++%3A+Nizamuddin+Rizwan;%3E+role++++++%3A+Python+Developer+%7C+Aspiring+Data+Scientist;%3E+creative++%3A+Photographer+%7C+Videographer;%3E+building++%3A+Political+Organization+Platform;%3E+improving+%3A+MyShop+E-commerce;%3E+learning++%3A+Python%2C+SQL%2C+Analytics%2C+Automation;%3E+status++++%3A+online+and+open+to+collaborate" width="760" alt="About me terminal animation" />
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:8B5CF6,100:0E7490" width="760" alt="" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=22D3EE&background=0D1117&center=true&vCenter=true&width=780&height=60&lines=%24+whoami+%E2%86%92+Nizamuddin+Rizwan;%24+role+%E2%86%92+Full+Stack+Web+Developer;%24+stack+%E2%86%92+Python+%7C+JavaScript+%7C+React+%7C+Next.js+%7C+Node.js;%24+building+%E2%86%92+Political+Organization+Platform;%24+improving+%E2%86%92+MyShop+E-commerce;%24+learning+%E2%86%92+SQL+%7C+Data+Analytics+%7C+Automation;%24+status+%E2%86%92+online+and+open+to+collaborate" alt="Terminal typing animation" />
 
-<br/><br/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:0E7490,100:8B5CF6&text=nizamuddin%40rizwan%3A%20~%2Fabout-me%20%E2%80%94%20developer.js&fontSize=15&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Terminal window" />
+
+```js
+const developer = {
+  name: "Nizamuddin Rizwan",
+  role: "Full Stack Web Developer",
+  also: ["Python Developer", "Aspiring Data Scientist"],
+  creative: ["Photographer", "Videographer"],
+  building: "Political Organization Management Platform",
+  improving: "MyShop E-commerce Platform",
+  learning: ["Python", "SQL", "Data Analytics", "Automation"],
+  openTo: "Collaboration on Python, data & web projects",
+  motto: "Logic meets creativity.",
+
+  sayHi() {
+    return "Let's build something great together! 🚀";
+  },
+};
+```
+
+<div align="center">
 
 <table>
 <tr>
@@ -114,13 +132,6 @@ Online shopping with product management, customer experience and admin features.
 </tr>
 </table>
 
-<!--
-OPTIONAL: live repository cards.
-Replace MY-REPO-NAME with a REAL repository name from your GitHub, then delete the lines "<!--" and "-->" around this block.
-
-<a href="https://github.com/nizamuddin-rizwan/MY-REPO-NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nizamuddin-rizwan&repo=MY-REPO-NAME&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&icon_color=8B5CF6&hide_border=true&border_radius=14" alt="Repo card" /></a>
--->
-
 <div align="center">
   <a href="https://github.com/nizamuddin-rizwan?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Projects-View_Repositories-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects" /></a>
 </div>
@@ -163,10 +174,11 @@ Replace MY-REPO-NAME with a REAL repository name from your GitHub, then delete t
 <img src="https://streak-stats.demolab.com?user=nizamuddin-rizwan&background=0D1117&ring=22D3EE&fire=F472B6&currStreakNum=FFFFFF&sideNums=A5F3FC&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&stroke=1E293B&hide_border=true&border_radius=14" alt="Contribution streak" />
 </div>
 
-### 📈 Contribution Activity Graph
+### 📈 Contribution Activity
 
 <div align="center">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=nizamuddin-rizwan&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ffffff&area=true&area_color=0e7490&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nizamuddin-rizwan&theme=tokyonight" width="49%" alt="Contribution stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nizamuddin-rizwan&theme=tokyonight" width="49%" alt="Most commit language" />
 </div>
 
 ### 🟩 Commit Graph
