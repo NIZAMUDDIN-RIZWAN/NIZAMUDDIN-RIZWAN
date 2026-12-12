@@ -43,7 +43,47 @@
 </div>
 
 <div align="center">
-  <img src="./about-me.svg" width="100%" alt="About me: Nizamuddin Rizwan, Full Stack Web Developer" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0E7490,100:8B5CF6&text=Hi%2C%20I%27m%20Nizamuddin%20Rizwan&fontSize=30&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Hi, I'm Nizamuddin Rizwan" />
+
+### 💻 Full Stack Web Developer
+**Python Developer** &nbsp;✦&nbsp; **Aspiring Data Scientist** &nbsp;✦&nbsp; **Photographer** &nbsp;✦&nbsp; **Videographer**
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🔭 Building
+Political Organization<br/>Management Platform
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🛍️ Improving
+MyShop<br/>E-commerce Platform
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🌱 Learning
+Python • SQL<br/>Data Analytics • Automation
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🤝 Open To
+Collaboration on Python,<br/>data & web projects
+
+</td>
+</tr>
+</table>
+
+> ### ✨ *"Logic meets creativity."*
+
+**Let's build something great together! 🚀**
+
 </div>
 
 <div align="center">
