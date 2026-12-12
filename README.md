@@ -32,36 +32,36 @@
 
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<div align="center">
+  <img src="./assets/about-me.svg" width="100%" alt="About Nizamuddin Rizwan - animated terminal" />
+</div>
 
-```python
-class NizamuddinRizwan:
-    role      = ["Aspiring Data Scientist", "Python Developer"]
-    creative  = ["Photographer", "Videographer", "Designer"]
-    building  = ["Political Org Platform", "MyShop E-commerce"]
-    learning  = ["Data Analytics", "SQL", "Automation", "Full-Stack"]
-    ask_me_about = ["Python", "Excel", "Web Dev", "Photography", "E-commerce"]
-    motto     = "Logic meets creativity."
+<br/>
 
-    def say_hi(self):
-        return "Let's build something great together! 🚀"
-```
+<div align="center">
 
-</td>
-<td width="38%" valign="top">
+| 🔭 Building | 🛍️ Improving | 🌱 Learning |
+|:---:|:---:|:---:|
+| **Political Organization<br/>Management Platform** | **MyShop<br/>E-commerce Platform** | **Python · SQL<br/>Analytics · Automation** |
 
-- 🔭 Building a **political organization management platform**
-- 🛍️ Improving **MyShop**, my e-commerce project
-- 🌱 Learning **Python · SQL · Analytics · Automation**
-- 👯 Open to **collaboration** on data, web & creative tech
-- 📫 **rizwannizamuddin1@gmail.com**
-- ⚡ Writing code *and* capturing moments
+<br/>
 
-</td>
-</tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=1000&color=A5F3FC&center=true&vCenter=true&width=720&height=40&lines=%F0%9F%91%AF+Open+to+collaborate+on+Python%2C+data+%26+web+projects;%F0%9F%92%AC+Ask+me+about+Python%2C+Excel%2C+Data+Analysis%2C+E-commerce;%F0%9F%93%B8+Code+by+day%2C+camera+by+heart" alt="Collaboration typing animation" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+<img src="https://img.shields.io/badge/Web_Dev-0E7490?style=for-the-badge&logo=html5&logoColor=white" alt="Web Dev" />
+<img src="https://img.shields.io/badge/Photography-8B5CF6?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Photography" />
+<img src="https://img.shields.io/badge/Videography-EC4899?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Videography" />
+<img src="https://img.shields.io/badge/E--commerce-F59E0B?style=for-the-badge&logo=shopify&logoColor=white" alt="E-commerce" />
+
+<br/><br/>
+
+<a href="mailto:rizwannizamuddin1@gmail.com"><img src="https://img.shields.io/badge/📫_Reach_me-rizwannizamuddin1@gmail.com-22D3EE?style=for-the-badge&labelColor=0f172a" alt="Email me" /></a>
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
